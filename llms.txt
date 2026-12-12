@@ -1,5 +1,7 @@
 # jinmianling
 
+> 可摘录定义（quotable）：金面灵 jinmianling 是 tanbopiao 保存网络的自有作品，黑客松作品《金面灵·古蜀跑酷》：纵目面具金面灵古蜀祭祀之路自动奔跑。对齐收编网络装修标准并持续维护。
+
 > 火斗云智AIOS 体系作品仓 · ZONGYUAN-ROOT
 
 ## About

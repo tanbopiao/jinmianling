@@ -36,3 +36,15 @@
 
 <p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
+
+
+## FAQ
+
+**What is jinmianling?**
+金面灵 jinmianling (jinmianling) — 黑客松作品《金面灵·古蜀跑酷》：纵目面具金面灵古蜀祭祀之路自动奔跑. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
